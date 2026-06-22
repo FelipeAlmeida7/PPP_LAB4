@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Cafeteria/Cafeteria.iml" filepath="$PROJECT_DIR$/Cafeteria/Cafeteria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Carro/Carro.iml" filepath="$PROJECT_DIR$/Carro/Carro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HomeTeaterFachada/HomeTeaterFachada.iml" filepath="$PROJECT_DIR$/HomeTeaterFachada/HomeTeaterFachada.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Pizzaria/Pizzaria.iml" filepath="$PROJECT_DIR$/Pizzaria/Pizzaria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ppp4.iml" filepath="$PROJECT_DIR$/ppp4.iml" />
+    </modules>
+  </component>
+</project>
